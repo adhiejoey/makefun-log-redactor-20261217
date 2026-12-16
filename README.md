@@ -10,7 +10,7 @@ Entry for make.fun's bounty
 ## Run it
 
 ```sh
-node main.mjs
+node main.ts
 ```
 
 Reads each `/input/<id>.in`, writes the sanitized log to
